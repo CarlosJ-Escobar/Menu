@@ -1,0 +1,39 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background-color:#111;
+    font-family:Arial, sans-serif;
+    text-align:center;
+    color:white;
+}
+
+header{
+    padding:20px;
+    background:#000;
+    border-bottom:2px solid #c89b6d;
+}
+
+header h1{
+    color:#c89b6d;
+    margin-bottom:5px;
+}
+
+header p{
+    color:#ddd;
+}
+
+main{
+    padding:20px;
+}
+
+.menu-img{
+    width:100%;
+    max-width:1000px;
+    height:auto;
+    border-radius:10px;
+    box-shadow:0 0 20px rgba(200,155,109,0.4);
+}
